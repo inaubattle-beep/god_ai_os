@@ -1,0 +1,10 @@
+# God AI OS Requirements
+
+# API Clients
+openai>=1.0.0
+requests>=2.31.0
+
+# Optional: Local AI Models
+# Uncomment if you want to use local_chat.py
+# transformers>=4.30.0
+# torch>=2.0.0

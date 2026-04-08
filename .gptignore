@@ -1,0 +1,7 @@
+# Ignore files for GPT AI
+*.log
+*.tmp
+*.cache
+*.bak
+*.swp
+*.ai_ignore
